@@ -1,5 +1,5 @@
 # Hybrid Upscaler
-
+Please support me on Patreon I really need to get a new GPU and some other hardware link-https://www.patreon.com/Frametek/posts/frametek-v0-1-0-177955436
 A lightweight Windows 11 overlay that moves upscaling, sharpening, frame pacing and motion-compensated frame
 interpolation onto a **second GPU** (for example the integrated GPU that drives your monitor), so the main GPU only
 has to render the game. An optional small AI stage runs on an **Intel NPU** through OpenVINO.
