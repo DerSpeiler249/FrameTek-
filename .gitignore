@@ -1,0 +1,22 @@
+# build output
+build/
+out/
+cmake-build-*/
+*.obj
+*.pdb
+*.ilk
+# Visual Studio / editors
+.vs/
+.vscode/
+CppProperties.json
+*.user
+*.suo
+# runtime caches and logs
+npu_cache/
+*.log
+# python
+__pycache__/
+*.pyc
+# large local media
+*.mp4
+*.mkv
